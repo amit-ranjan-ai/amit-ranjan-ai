@@ -186,29 +186,6 @@ A responsive personal portfolio showcasing my technical skills, projects, and so
 
 ---
 
-## 04. GalaxyMind — AI-Powered Interactive Experience
-
-<p>
-  <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-orange?style=for-the-badge" alt="In Progress" />
-</p>
-
-An experimental project exploring AI interactions and immersive 3D interfaces.
-
-### Current Exploration
-
-- 🌌 Interactive 3D interfaces.
-- 🧊 React Three Fiber.
-- 🤖 AI assistant integration.
-- 🧠 Local LLM experimentation using Ollama.
-
-### Technology Exploration
-
-`React` `React Three Fiber` `Ollama` `LLMs`
-
-*This project is under active development. Public source and demo links will be added when published.*
-
----
-
 # 🛠️ Technical Skills
 
 ### Programming Languages
@@ -245,8 +222,8 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 
 <p align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=amit-ranjan-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&cache_seconds=1800"
+    src="https://github-stats-extended.vercel.app/api?username=amit-ranjan-ai&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true"
+    height="180"
     alt="GitHub Statistics"
   />
 </p>
@@ -255,19 +232,20 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 
 <p align="center">
   <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=amit-ranjan-ai&layout=compact&langs_count=10&theme=transparent&hide_border=true"
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit-ranjan-ai&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&cache_seconds=1800"
     alt="Most Used Programming Languages"
   />
 </p>
 
-> Language statistics are calculated from the languages detected in your public GitHub repositories. They represent repository code distribution, not your overall proficiency.
+> Language statistics represent the distribution of languages detected in your GitHub repositories, not your overall skill level.
 
 ## 🔥 Contribution Streak
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=amit-ranjan-ai&theme=transparent&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=amit-ranjan-ai&theme=transparent&hide_border=true"
+    height="180"
     alt="GitHub Contribution Streak"
   />
 </p>
@@ -275,21 +253,24 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=amit-ranjan-ai&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
+  <a href="https://github.com/amit-ranjan-ai">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=amit-ranjan-ai&theme=github-compact&hide_border=true&area=true"
+      width="100%"
+      alt="GitHub Contribution Activity"
+    />
+  </a>
 </p>
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=amit-ranjan-ai&theme=flat&no-frame=true&margin-w=8&column=6"
-    width="100%"
-    alt="GitHub Profile Trophies"
-  />
+  <a href="https://github.com/amit-ranjan-ai?tab=achievements">
+    <img
+      src="https://img.shields.io/badge/VIEW-GitHub_Achievements-181717?style=for-the-badge&logo=github"
+      alt="View GitHub Achievements"
+    />
+  </a>
 </p>
 
 ---
@@ -338,6 +319,7 @@ Vinoba Bhave University
 <p align="center">
   ⭐ Thanks for visiting my profile! Let's build something meaningful.
 </p>
+
 
 
 

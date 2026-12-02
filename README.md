@@ -1,26 +1,27 @@
 
-<!--
-  GitHub Profile README
-  Repository: https://github.com/amit-ranjan-ai/amit-ranjan-ai
--->
-
-<div align="center">
-
-<img src="Amit%20Ranjan%20AI%20Engineer%20Glassmorphism%20Banner.png" width="100%" alt="Amit Ranjan - AI Engineer and Python Developer" />
-
-# Amit Ranjan
-
-### AI Engineer | Python Developer | Generative AI | Full Stack Developer
-
-**Building practical AI-powered applications and reliable software systems.**
-
-<p>
-  <a href="https://github.com/amit-ranjan-ai">GitHub Profile</a> •
-  <a href="https://amit-portfolio-teal.vercel.app/">Portfolio</a> •
-  <a href="mailto:amitranjanhzb7@gmail.com">Email</a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amit-ranjan-ai/amit-ranjan-ai/main/Amit%20Ranjan%20AI%20Engineer%20Glassmorphism%20Banner.png" width="100%" alt="Amit Ranjan - AI Engineer" />
 </p>
 
-</div>
+<h1 align="center">Hi, I'm Amit Ranjan 👋</h1>
+
+<h3 align="center">AI Engineer | Python Developer | Generative AI | Full Stack Developer</h3>
+
+<p align="center">
+  Building practical AI-powered applications and reliable software systems.
+</p>
+
+<p align="center">
+  <a href="https://github.com/amit-ranjan-ai">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/amit-ranjan-ai/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://amit-portfolio-teal.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-168BDB?style=for-the-badge&logo=vercel" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
@@ -36,6 +37,7 @@ I enjoy engineering complete applications — from API design and database archi
 - 🌐 Developing frontend applications using React and TypeScript.
 - 🗄️ Working with PostgreSQL, SQLAlchemy, and Alembic.
 - 🔐 Interested in authentication, access control, application security, and software quality.
+- 🧪 Focused on automated testing and maintainable software.
 - 🎯 Open to entry-level AI Engineer, Generative AI Engineer, and Python Developer opportunities.
 
 ---
@@ -44,19 +46,24 @@ I enjoy engineering complete applications — from API design and database archi
 
 ## 01. ResolveIQ — AI-Powered IT Operations & Support Intelligence
 
+<p>
+  <img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-0969DA?style=for-the-badge" alt="Flagship Project" />
+  <img src="https://img.shields.io/badge/STATUS-DEPLOYED-168BDB?style=for-the-badge" alt="Deployed" />
+</p>
+
 An organisation-aware IT operations and support platform designed to manage tickets, teams, SLA monitoring, internal knowledge, and AI-assisted support workflows.
 
-### 🔗 Project Links
+### 🔗 Explore ResolveIQ
 
 <p>
-  <a href="https://github.com/amit-ranjan-ai/ResolveIQ">
-    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="ResolveIQ source code" />
-  </a>
   <a href="https://resolve-iq-tau.vercel.app/">
-    <img src="https://img.shields.io/badge/Live-Application-000000?style=for-the-badge&logo=vercel" alt="ResolveIQ live application" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_ResolveIQ-0969DA?style=for-the-badge" alt="ResolveIQ Live Demo" />
   </a>
-  <a href="https://resolveiq-backend-m0lc.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API-Documentation-009688?style=for-the-badge&logo=fastapi" alt="ResolveIQ API documentation" />
+  <a href="https://github.com/amit-ranjan-ai/ResolveIQ">
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="ResolveIQ Source Code" />
+  </a>
+  <a href="https://github.com/amit-ranjan-ai/ResolveIQ#readme">
+    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="ResolveIQ Documentation" />
   </a>
 </p>
 
@@ -97,19 +104,24 @@ python -m pytest -q
 
 ## 02. GameVerse AI — Hybrid Game Recommendation Platform
 
+<p>
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-168BDB?style=for-the-badge" alt="Completed" />
+  <img src="https://img.shields.io/badge/AI-RECOMMENDATION_SYSTEM-0969DA?style=for-the-badge" alt="AI Recommendation System" />
+</p>
+
 A full-stack gaming platform that helps players discover games through personalised recommendations using machine learning and player preferences.
 
-### 🔗 Project Links
+### 🔗 Explore GameVerse AI
 
 <p>
-  <a href="https://github.com/amit-ranjan-ai/GameVerse-AI">
-    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="GameVerse AI source code" />
-  </a>
   <a href="https://game-verse-ai.vercel.app/">
-    <img src="https://img.shields.io/badge/Live-Application-000000?style=for-the-badge&logo=vercel" alt="GameVerse AI live application" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_GameVerse-0969DA?style=for-the-badge" alt="GameVerse Live Demo" />
   </a>
-  <a href="https://gameverse-ai-backend-hlx4.onrender.com/docs">
-    <img src="https://img.shields.io/badge/API-Documentation-009688?style=for-the-badge&logo=fastapi" alt="GameVerse AI API documentation" />
+  <a href="https://github.com/amit-ranjan-ai/GameVerse-AI">
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="GameVerse Source Code" />
+  </a>
+  <a href="https://github.com/amit-ranjan-ai/GameVerse-AI#readme">
+    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="GameVerse Documentation" />
   </a>
 </p>
 
@@ -143,16 +155,23 @@ A full-stack gaming platform that helps players discover games through personali
 
 ## 03. Personal Portfolio — Developer Portfolio
 
-A personal portfolio presenting my technical skills, projects, and software development work.
+<p>
+  <img src="https://img.shields.io/badge/STATUS-DEPLOYED-168BDB?style=for-the-badge" alt="Deployed" />
+</p>
 
-### 🔗 Project Links
+A responsive personal portfolio showcasing my technical skills, projects, and software development work.
+
+### 🔗 Explore Portfolio
 
 <p>
-  <a href="https://github.com/amit-ranjan-ai/amit-portfolio">
-    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="Portfolio source code" />
-  </a>
   <a href="https://amit-portfolio-teal.vercel.app/">
-    <img src="https://img.shields.io/badge/Live-Portfolio-000000?style=for-the-badge&logo=vercel" alt="Live portfolio" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Explore-0969DA?style=for-the-badge" alt="Live Portfolio" />
+  </a>
+  <a href="https://github.com/amit-ranjan-ai/amit-portfolio">
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="Portfolio Source Code" />
+  </a>
+  <a href="https://github.com/amit-ranjan-ai/amit-portfolio#readme">
+    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="Portfolio Documentation" />
   </a>
 </p>
 
@@ -164,37 +183,24 @@ A personal portfolio presenting my technical skills, projects, and software deve
 
 ## 04. GalaxyMind — AI-Powered Interactive Experience
 
-An experimental project exploring AI interactions and immersive 3D interfaces.
+<p>
+  <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-orange?style=for-the-badge" alt="In Progress" />
+</p>
 
-<kbd>🚧 IN PROGRESS</kbd>
+An experimental project exploring AI interactions and immersive 3D interfaces.
 
 ### Current Exploration
 
-- Interactive 3D interfaces.
-- React Three Fiber.
-- AI assistant integration.
-- Local LLM experimentation using Ollama.
+- 🌌 Interactive 3D interfaces.
+- 🧊 React Three Fiber.
+- 🤖 AI assistant integration.
+- 🧠 Local LLM experimentation using Ollama.
 
 ### Technology Exploration
 
 `React` `React Three Fiber` `Ollama` `LLMs`
 
-*Source repository and public demo will be linked when the project is published.*
-
----
-
-# 🧠 AI & Engineering Interests
-
-| Area | Concepts and Technologies |
-|---|---|
-| Machine Learning | TF-IDF, cosine similarity, recommendation systems |
-| Generative AI | LLM integration, local model experimentation |
-| Backend Engineering | Python, FastAPI, REST APIs, authentication, RBAC |
-| Database Engineering | PostgreSQL, SQLAlchemy, Alembic |
-| Frontend Engineering | React, TypeScript, Vite, Tailwind CSS |
-| Real-Time Systems | WebSockets, Valkey Pub/Sub |
-| Software Quality | Pytest, Vitest, Ruff, automated testing |
-| Deployment | Render, Vercel |
+*This project is under active development. Public source and demo links will be added when published.*
 
 ---
 
@@ -202,44 +208,65 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,c" alt="Python, JavaScript, TypeScript, Java and C" />
-</p>
+`Python` `JavaScript` `TypeScript` `Java` `C` `SQL`
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" alt="React, Vite, HTML, CSS and Tailwind" />
+`React.js` `HTML5` `CSS3` `Vite` `Tailwind CSS`
+
+### Backend Development
+
+`Python` `FastAPI` `REST APIs` `SQLAlchemy` `Alembic`
+
+### Artificial Intelligence & Machine Learning
+
+`Scikit-learn` `TF-IDF` `Cosine Similarity` `Hybrid Recommendation Systems` `LLM Integration` `Ollama`
+
+### Databases & Real-Time Systems
+
+`PostgreSQL` `MySQL` `Valkey` `WebSockets` `Pub/Sub`
+
+### Testing & Code Quality
+
+`Pytest` `Vitest` `Ruff` `Automated Testing`
+
+### Tools & Deployment
+
+`Git` `GitHub` `VS Code` `Postman` `Vercel` `Render`
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amit-ranjan-ai&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit-ranjan-ai&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
 </p>
 
-### Backend & Databases
+## 🔥 Contribution Streak
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis" alt="FastAPI, PostgreSQL and Redis" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=amit-ranjan-ai&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
-### Tools & Platforms
+## 📈 Contribution Activity
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,docker" alt="Git, GitHub, VS Code, Vercel and Docker" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amit-ranjan-ai&theme=github-compact&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=amit-ranjan-ai&theme=flat&no-frame=true&margin-w=8" width="100%" alt="GitHub Profile Trophies" />
 </p>
 
 ---
 
-# 📊 GitHub Activity
-
-Explore my live GitHub profile for contribution activity, repositories, languages, commits, and project history.
+# 🧊 Technology Icons
 
 <p align="center">
-  <a href="https://github.com/amit-ranjan-ai?tab=overview">
-    <img src="https://img.shields.io/badge/View-GitHub_Contributions-238636?style=for-the-badge&logo=github" alt="View GitHub contributions" />
-  </a>
-  <a href="https://github.com/amit-ranjan-ai?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All_Repositories-181717?style=for-the-badge&logo=github" alt="Explore repositories" />
-  </a>
-  <a href="https://github.com/amit-ranjan-ai?tab=stars">
-    <img src="https://img.shields.io/badge/View-Starred_Projects-yellow?style=for-the-badge&logo=github" alt="View starred projects" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,react,vite,html,css,fastapi,postgres,mysql,git,github,vercel&perline=8" alt="Technology Stack Icons" />
 </p>
 
 ---
@@ -254,27 +281,30 @@ Vinoba Bhave University
 
 # 📫 Connect With Me
 
-<p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/amit-ranjan-ai/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
   <a href="mailto:amitranjanhzb7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Amit Ranjan" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/amit-ranjan-ai">
-    <img src="https://img.shields.io/badge/GitHub-amit--ranjan--ai-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://amit-portfolio-teal.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel" alt="Visit portfolio" />
-  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amit-ranjan-ai&label=PROFILE%20VIEWS&color=168BDB&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-<div align="center">
+<h3 align="center">💡 Building intelligent solutions through AI and software engineering.</h3>
 
-**Building intelligent, useful, and scalable applications through AI and modern software engineering.**
+<p align="center">
+  ⭐ Thanks for visiting my profile! Let's build something meaningful.
+</p>
 
-⭐ Thanks for visiting my profile!
-
-</div>
 
 
 

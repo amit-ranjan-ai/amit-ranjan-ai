@@ -57,13 +57,13 @@ An organisation-aware IT operations and support platform designed to manage tick
 
 <p>
   <a href="https://resolve-iq-tau.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_ResolveIQ-0969DA?style=for-the-badge" alt="ResolveIQ Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_ResolveIQ-0969DA?style=for-the-badge" alt="ResolveIQ Live Demo" />
   </a>
   <a href="https://github.com/amit-ranjan-ai/ResolveIQ">
-    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="ResolveIQ Source Code" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="ResolveIQ Source Code" />
   </a>
   <a href="https://github.com/amit-ranjan-ai/ResolveIQ#readme">
-    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="ResolveIQ Documentation" />
+    <img src="https://img.shields.io/badge/DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="ResolveIQ Documentation" />
   </a>
 </p>
 
@@ -115,13 +115,13 @@ A full-stack gaming platform that helps players discover games through personali
 
 <p>
   <a href="https://game-verse-ai.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_GameVerse-0969DA?style=for-the-badge" alt="GameVerse Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_GameVerse-0969DA?style=for-the-badge" alt="GameVerse Live Demo" />
   </a>
   <a href="https://github.com/amit-ranjan-ai/GameVerse-AI">
-    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="GameVerse Source Code" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="GameVerse Source Code" />
   </a>
   <a href="https://github.com/amit-ranjan-ai/GameVerse-AI#readme">
-    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="GameVerse Documentation" />
+    <img src="https://img.shields.io/badge/DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="GameVerse Documentation" />
   </a>
 </p>
 
@@ -153,7 +153,7 @@ A full-stack gaming platform that helps players discover games through personali
 
 ---
 
-## 03. Personal Portfolio — Developer Portfolio
+## 03. Personal Portfolio — Interactive Developer Portfolio
 
 <p>
   <img src="https://img.shields.io/badge/STATUS-DEPLOYED-168BDB?style=for-the-badge" alt="Deployed" />
@@ -165,19 +165,24 @@ A responsive personal portfolio showcasing my technical skills, projects, and so
 
 <p>
   <a href="https://amit-portfolio-teal.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Explore-0969DA?style=for-the-badge" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-Explore-0969DA?style=for-the-badge" alt="Live Portfolio" />
   </a>
   <a href="https://github.com/amit-ranjan-ai/amit-portfolio">
-    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="Portfolio Source Code" />
-  </a>
-  <a href="https://github.com/amit-ranjan-ai/amit-portfolio#readme">
-    <img src="https://img.shields.io/badge/📖_DOCUMENTATION-Project_README-168BDB?style=for-the-badge" alt="Portfolio Documentation" />
+    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="Portfolio Source Code" />
   </a>
 </p>
 
+### Features
+
+- Interactive project case studies with architecture explorers.
+- Side-by-side project comparison.
+- Searchable and filterable technical skills explorer.
+- Animated project metrics and visual effects.
+- Responsive design and smooth navigation.
+
 ### Technology Stack
 
-`React` `TypeScript` `Vite` `CSS` `Vercel`
+`React` `TypeScript` `Vite` `Framer Motion` `Three.js` `CSS` `Vercel`
 
 ---
 
@@ -239,26 +244,52 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amit-ranjan-ai&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit-ranjan-ai&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=amit-ranjan-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&cache_seconds=1800"
+    alt="GitHub Statistics"
+  />
 </p>
+
+## 💻 Most Used Programming Languages
+
+<p align="center">
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit-ranjan-ai&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&theme=transparent&hide_border=true&cache_seconds=1800"
+    alt="Most Used Programming Languages"
+  />
+</p>
+
+> Language statistics are calculated from the languages detected in your public GitHub repositories. They represent repository code distribution, not your overall proficiency.
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amit-ranjan-ai&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=amit-ranjan-ai&theme=transparent&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amit-ranjan-ai&theme=github-compact&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=amit-ranjan-ai&theme=github-compact&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amit-ranjan-ai&theme=flat&no-frame=true&margin-w=8" width="100%" alt="GitHub Profile Trophies" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=amit-ranjan-ai&theme=flat&no-frame=true&margin-w=8&column=6"
+    width="100%"
+    alt="GitHub Profile Trophies"
+  />
 </p>
 
 ---
@@ -266,7 +297,10 @@ An experimental project exploring AI interactions and immersive 3D interfaces.
 # 🧊 Technology Icons
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,react,vite,html,css,fastapi,postgres,mysql,git,github,vercel&perline=8" alt="Technology Stack Icons" />
+  <img
+    src="https://skillicons.dev/icons?i=python,js,ts,java,c,react,vite,html,css,fastapi,postgres,mysql,git,github,vercel&perline=8"
+    alt="Programming Languages and Technology Stack Icons"
+  />
 </p>
 
 ---
@@ -304,6 +338,7 @@ Vinoba Bhave University
 <p align="center">
   ⭐ Thanks for visiting my profile! Let's build something meaningful.
 </p>
+
 
 
 
